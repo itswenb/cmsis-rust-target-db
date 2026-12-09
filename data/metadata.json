@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "record_count": 15638,
-  "pdsc_file_count": 1492,
-  "rust_target_resolved_count": 15597,
+  "record_count": 15671,
+  "pdsc_file_count": 1495,
+  "rust_target_resolved_count": 15630,
   "rust_target_unresolved_count": 41,
-  "source_index_sha256": "b03c7310929a1c3d12801272f5fea93f44b099638818050004fdafaf389be19e"
+  "source_index_sha256": "06f142d6a9c8e3e8324b32e265617c78120e51d83dd0761c5559f31d6662df2a"
 }
